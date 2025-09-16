@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proxy", "src\Proxy\Proxy.csproj", "{F484646F-4539-372D-B353-0A22F6110E5C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proxy.Tests", "tests\Proxy.Tests\Proxy.Tests.csproj", "{84D5E9E7-4C2E-6719-529C-778D894E5CF9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F484646F-4539-372D-B353-0A22F6110E5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F484646F-4539-372D-B353-0A22F6110E5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F484646F-4539-372D-B353-0A22F6110E5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F484646F-4539-372D-B353-0A22F6110E5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84D5E9E7-4C2E-6719-529C-778D894E5CF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84D5E9E7-4C2E-6719-529C-778D894E5CF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84D5E9E7-4C2E-6719-529C-778D894E5CF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84D5E9E7-4C2E-6719-529C-778D894E5CF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1E9D232-9296-4183-BB3F-343D4024AFF9}
+	EndGlobalSection
+EndGlobal
